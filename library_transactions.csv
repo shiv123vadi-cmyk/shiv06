@@ -1,0 +1,5 @@
+Transaction ID,Date,User ID,Book Title,Genre,Borrowing Duration (Days)
+T001,2026-01-05,U101,Dune,Sci-Fi,7
+T002,2026-01-12,U102,Atomic Habits,Self-Help,14
+T003,2026-01-18,U101,Dune,Sci-Fi,21
+T004,2026-02-02,U103,The Alchemist,Fiction,10
